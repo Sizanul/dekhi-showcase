@@ -5,8 +5,8 @@
 
 <p align="center"><a href="https://dekhi.app"><b>dekhi.app</b></a></p>
 
-<p align="center"><img src="demo.gif" width="760" alt="Dekhi in use"></p>
-<p align="center"><a href="dekhi-demo.mp4"><b>▶ Watch the full demo video (60 s)</b></a></p>
+<p align="center"><a href="https://dekhi.app/media/tour.mp4"><img src="demo.gif" width="760" alt="Dekhi in use"></a></p>
+<p align="center"><a href="https://dekhi.app/media/tour.mp4"><b>▶ Watch the full demo video (60 s)</b></a></p>
 
 ---
 
